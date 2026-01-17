@@ -1,3 +1,5 @@
+import math
+
 def add(a, b):
     return a + b
 
@@ -12,6 +14,18 @@ def divide(a, b):
         return "Error: Division by zero"
     return a / b
 
+def power(a, b):
+    return a ** b
+
+def modulus(a, b):
+    return a % b
+
+def square_root(a):
+    if a < 0:
+        return "Error: Cannot find square root of negative number"
+    return math.sqrt(a)
+
+
 
 def menu():
     print("\n--- Python Calculator ---")
@@ -19,8 +33,10 @@ def menu():
     print("2. Subtract")
     print("3. Multiply")
     print("4. Divide")
-    print("5. Exit")
-
+    print("5. Power")
+    print("6. Modulus")
+    print("7. Square Root")
+    print("8. Exit")
 
 while True:
     menu()
@@ -46,5 +62,6 @@ while True:
             print("Result:", multiply(a, b))
         elif choice == '4':
             print("Result:", divide(a, b))
+        
     else:
         print("Invalid choice. Try again.")
